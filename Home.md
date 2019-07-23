@@ -26,4 +26,5 @@
 ![хакатон edit](https://user-images.githubusercontent.com/17653212/61713945-fecc3080-ad59-11e9-9cb8-f26f2e9eaa24.jpg)
 
 И, наконец, бот для хакатона, который встраивается в беседу:
+<br>(ссылка на покрупнее для глазок https://drive.google.com/file/d/1pfR908HuRr9eXByaRv8YfDufYa9P7Tx5/view?usp=sharing)
 ![ST Bot_hackathon](https://user-images.githubusercontent.com/17653212/61714039-34711980-ad5a-11e9-9577-50b5ed392013.png)
